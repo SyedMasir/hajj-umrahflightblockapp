@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flight Blocks Marketplace — UI Prototype</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">FB</div>
+        <div>
+          <h1>Flight Blocks Marketplace</h1>
+          <p>Interactive UI prototype (admin + customer panels)</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn ghost">Preview Theme</button>
+        <button class="btn primary">Request Demo</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <h2>Pages</h2>
+        <button class="tab-btn active" data-tab="overview">Overview</button>
+        <button class="tab-btn" data-tab="admin">Admin Panel</button>
+        <button class="tab-btn" data-tab="customer">Customer Account</button>
+      </aside>
+
+      <section class="content">
+        <article id="overview" class="tab-panel active">
+          <div class="hero card">
+            <span class="badge">MVP Wireframe</span>
+            <h2>What this prototype shows</h2>
+            <p>
+              A simple visual concept for your web app with two main areas: the
+              <strong>Admin Panel</strong> and the <strong>Customer Account</strong> for
+              travel agents.
+            </p>
+            <div class="hero-grid">
+              <div>
+                <h3>Admin priorities</h3>
+                <ul>
+                  <li>Verification queue</li>
+                  <li>Listings moderation</li>
+                  <li>Disputes and transaction visibility</li>
+                  <li>Fee and platform controls</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Agent priorities</h3>
+                <ul>
+                  <li>Post sell flight blocks</li>
+                  <li>Post buy requests</li>
+                  <li>Search and negotiate deals</li>
+                  <li>Track deal status and notifications</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="admin" class="tab-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Admin Panel</h2>
+              <p>For owner and operations team</p>
+            </div>
+            <button class="btn primary">+ Add Admin</button>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="card kpi">
+              <p>Pending Verifications</p>
+              <h3>28</h3>
+            </div>
+            <div class="card kpi">
+              <p>Active Listings</p>
+              <h3>174</h3>
+            </div>
+            <div class="card kpi">
+              <p>Open Disputes</p>
+              <h3>6</h3>
+            </div>
+            <div class="card kpi">
+              <p>Deals This Month</p>
+              <h3>412</h3>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <h3>Verification Queue</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Agency</th>
+                    <th>Country</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Al Noor Travel</td>
+                    <td>UAE</td>
+                    <td><span class="status pending">Pending</span></td>
+                    <td><button class="mini">Review</button></td>
+                  </tr>
+                  <tr>
+                    <td>Skyline Hajj Tours</td>
+                    <td>Saudi Arabia</td>
+                    <td><span class="status pending">Pending</span></td>
+                    <td><button class="mini">Review</button></td>
+                  </tr>
+                  <tr>
+                    <td>Golden Route Group</td>
+                    <td>Pakistan</td>
+                    <td><span class="status warning">More docs</span></td>
+                    <td><button class="mini">Review</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="card">
+              <h3>Platform Controls</h3>
+              <div class="field">
+                <label>Default Listing Expiry</label>
+                <input value="14 days" />
+              </div>
+              <div class="field">
+                <label>Commission per Deal</label>
+                <input value="2.5%" />
+              </div>
+              <div class="field">
+                <label>Max Active Posts / Agency</label>
+                <input value="40" />
+              </div>
+              <div class="field">
+                <label>Dispute SLA</label>
+                <input value="48 hours" />
+              </div>
+              <button class="btn primary block">Save Settings</button>
+            </div>
+          </div>
+        </article>
+
+        <article id="customer" class="tab-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Customer Account (Agent)</h2>
+              <p>Post buy or sell requests and manage deals</p>
+            </div>
+            <div class="stack-actions">
+              <button class="btn ghost">+ Post Buy Request</button>
+              <button class="btn primary">+ Post Sell Block</button>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="card kpi">
+              <p>Open Buy Requests</p>
+              <h3>13</h3>
+            </div>
+            <div class="card kpi">
+              <p>Open Sell Listings</p>
+              <h3>21</h3>
+            </div>
+            <div class="card kpi">
+              <p>Ongoing Deals</p>
+              <h3>7</h3>
+            </div>
+            <div class="card kpi">
+              <p>Unread Notifications</p>
+              <h3>4</h3>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <h3>Create Sell Block</h3>
+              <div class="form-grid">
+                <div class="field"><label>Origin</label><input placeholder="JED" /></div>
+                <div class="field"><label>Destination</label><input placeholder="KHI" /></div>
+                <div class="field"><label>Travel Date</label><input type="date" /></div>
+                <div class="field"><label>Cabin Class</label><input value="Economy" /></div>
+                <div class="field"><label>Seats</label><input value="35" /></div>
+                <div class="field"><label>Price / Seat</label><input value="$480" /></div>
+              </div>
+              <button class="btn primary">Publish Sell Listing</button>
+            </div>
+
+            <div class="card">
+              <h3>Recent Marketplace Matches</h3>
+              <ul class="match-list">
+                <li>
+                  <p><strong>JED → DAC</strong> · 22 seats · Economy</p>
+                  <span class="status success">Compatible</span>
+                </li>
+                <li>
+                  <p><strong>MED → ISB</strong> · 18 seats · Business</p>
+                  <span class="status pending">Needs counter offer</span>
+                </li>
+                <li>
+                  <p><strong>JED → LHE</strong> · 40 seats · Economy</p>
+                  <span class="status warning">High demand</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
